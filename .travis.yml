@@ -1,0 +1,7 @@
+sudo: required
+language: rust
+rust: nightly
+services:
+  - cassandra
+script:
+  - cargo test -- --nocapture
